@@ -7,8 +7,8 @@
   },
   "plugins": [
     {
-      "name": "zhide915-skills",
-      "source": "./plugins/zhide915-skills",
+      "name": "tzd",
+      "source": "./plugins/tzd",
       "description": "zhide915's personal skills"
     }
   ]

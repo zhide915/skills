@@ -6,7 +6,7 @@ One home for my personal skills and agents.
 
 ```sh
 claude plugin marketplace add zhide915/skills
-claude plugin install zhide915-skills@zhide915
+claude plugin install tzd@zhide915
 ```
 
 ## Update
@@ -15,7 +15,7 @@ The plugin runs from a copy of the last pushed commit. To get new commits:
 
 ```sh
 claude plugin marketplace update zhide915
-claude plugin update zhide915-skills
+claude plugin update tzd
 ```
 
 To update automatically instead, run `/plugin`, select **Marketplaces**, select `zhide915`, and then select **Enable auto-update**.
@@ -26,7 +26,7 @@ To test edits without committing them, add the marketplace from a clone:
 
 ```sh
 claude plugin marketplace add PATH_TO_REPO
-claude plugin install zhide915-skills@zhide915
+claude plugin install tzd@zhide915
 ```
 
 The plugin then loads in place from the working tree, uncommitted edits included. Edits take effect at the next session start, or when you run `/reload-plugins`.
@@ -40,5 +40,5 @@ Claude Code rejects a GitHub source for a marketplace that is registered from a 
 ```sh
 claude plugin marketplace remove zhide915
 claude plugin marketplace add zhide915/skills
-claude plugin install zhide915-skills@zhide915
+claude plugin install tzd@zhide915
 ```

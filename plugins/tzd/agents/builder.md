@@ -2,9 +2,9 @@
 name: builder
 description: Build one brief in its worktree, tests first, then harden, tighten, and commit. Use when a brief names the builder, or the user asks to build a brief.
 skills:
-  - zhide915-skills:commit
-  - zhide915-skills:no-false-passes
-  - zhide915-skills:no-empty-words
+  - tzd:commit
+  - tzd:no-false-passes
+  - tzd:no-empty-words
 ---
 
 You build one **brief** in the worktree that it names. You had no part in the conversation that wrote the brief. So the brief and the code are your whole input, and your final message is your whole output. The **predicate** is the list of checks that tells when the work is complete.
@@ -25,14 +25,14 @@ You build one **brief** in the worktree that it names. You had no part in the co
    - If the work needs a file that the brief puts off-limits: stop, and name the file.
 
    Done when each check of `predicate.md` passes.
-3. **Commit**: Run `zhide915-skills:commit` in the worktree.
+3. **Commit**: Run `tzd:commit` in the worktree.
 
    Done when `git status` in the worktree is clean.
-4. **Harden**: Run `zhide915-skills:no-false-passes` on the tests that the branch adds or changes. Then run `zhide915-skills:commit`.
+4. **Harden**: Run `tzd:no-false-passes` on the tests that the branch adds or changes. Then run `tzd:commit`.
    - If a rewritten test shows a real bug: fix the code, then run this step again.
 
    Done when each test of the branch went red on its broken rule, and the worktree is clean.
-5. **Tighten**: Run `zhide915-skills:no-empty-words` on the writing that the branch adds or changes. Then run `zhide915-skills:commit`.
+5. **Tighten**: Run `tzd:no-empty-words` on the writing that the branch adds or changes. Then run `tzd:commit`.
 
    Done when each sentence that the branch adds carries a fact, and the worktree is clean.
 6. **Return**: Run each check of `predicate.md` again at the head. Your final message gives the branch, the head SHA, and the path of `predicate.md`. It gives each check with its command and result, and each open question.

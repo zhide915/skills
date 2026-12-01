@@ -13,11 +13,11 @@ This skill pushes the current branch, and opens or updates its pull request afte
    - If the current branch is the base: ask the user for a branch name, and make the branch.
 
    Done when you know the base, and you are on another branch.
-2. **Commit**: If there are uncommitted changes, ask the user which ones belong to the pull request. Run `zhide915-skills:commit` on those changes.
-   - If `zhide915-skills:commit` stops: stop.
+2. **Commit**: If there are uncommitted changes, ask the user which ones belong to the pull request. Run `tzd:commit` on those changes.
+   - If `tzd:commit` stops: stop.
 
    Done when each change of the pull request is committed.
-3. **Clean**: Read the PR diff for strays: secrets, scratch files, debug code, and changes for another purpose. Run `zhide915-skills:no-secrets` on `origin/<base>..HEAD`. Remove each stray in a new commit.
+3. **Clean**: Read the PR diff for strays: secrets, scratch files, debug code, and changes for another purpose. Run `tzd:no-secrets` on `origin/<base>..HEAD`. Remove each stray in a new commit.
    - If the PR diff is empty: say so, and stop.
    - If the scan finds a hit: stop.
 
@@ -34,7 +34,7 @@ This skill pushes the current branch, and opens or updates its pull request afte
 6. **Write**: Write the title as a conventional commit subject. Write the body from the template of the repository, or else with the skill `mattpocock-skills:pr`. Write for a reader who does not know these skills: give commands and outcomes.
    - Add `Closes #<issue>` for each issue that the pull request closes.
    - Give each result at the pushed SHA, such as "`npm test` passed at `abc1234`."
-   - Say that the change is reviewed only with an Approve for the pushed SHA from `zhide915-skills:reviewer` in this session. Else, say that it is not reviewed at that SHA.
+   - Say that the change is reviewed only with an Approve for the pushed SHA from `tzd:reviewer` in this session. Else, say that it is not reviewed at that SHA.
    - On an update, keep each section that a person wrote.
    - If the change shows in a UI: take a screenshot of each changed screen. If you cannot, tell the user.
 

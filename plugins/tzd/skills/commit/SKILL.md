@@ -12,7 +12,7 @@ This skill commits changes as **atomic** commits. An atomic commit has one reaso
    - If nothing changed: say so, and stop.
 
    Done when you can name each staged file and its reason.
-2. **Scan**: Run `zhide915-skills:no-secrets` on the staged changes. Unstage each stray with `git restore --staged -- <path>`.
+2. **Scan**: Run `tzd:no-secrets` on the staged changes. Unstage each stray with `git restore --staged -- <path>`.
    - If the scan finds a hit: stop before any commit.
 
    Done when the scan is clean, and the index holds no stray.

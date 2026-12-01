@@ -20,10 +20,10 @@ This skill takes a goal from this conversation to reviewed branches. You plan an
    - If the goal is a metric: write a script that measures it. Put the script in each brief as a check. Freeze the script when two runs on the same code agree.
 
    Done when the user approved each brief.
-2. **Build**: For each brief, run `git fetch`, then `git worktree add <main checkout>/.scratch/worktrees/<item> -b <branch> origin/<base>`. Spawn the agent `zhide915-skills:builder` with the path of the brief. Spawn builders in parallel when their briefs touch different files.
+2. **Build**: For each brief, run `git fetch`, then `git worktree add <main checkout>/.scratch/worktrees/<item> -b <branch> origin/<base>`. Spawn the agent `tzd:builder` with the path of the brief. Spawn builders in parallel when their briefs touch different files.
 
    Done when each builder returned a head or a stop.
-3. **Verify**: At each head, run the checks of the brief yourself. Spawn the agent `zhide915-skills:reviewer` with the worktree, the head, the base, and the path of the brief. Spawn the agent `zhide915-skills:tester` with the worktree and the runtime claims of the brief. Turn each Block, each failed claim, and each worse metric into a correction brief. Then do step 2 again for that item.
+3. **Verify**: At each head, run the checks of the brief yourself. Spawn the agent `tzd:reviewer` with the worktree, the head, the base, and the path of the brief. Spawn the agent `tzd:tester` with the worktree and the runtime claims of the brief. Turn each Block, each failed claim, and each worse metric into a correction brief. Then do step 2 again for that item.
 
    Done when each item has an Approve and passed claims at its head, or the item stopped.
 4. **Close**: Remove each worktree of this run, and keep each branch. Tell the user the state of each item, its branch and head, and each question that is open.

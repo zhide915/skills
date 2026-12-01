@@ -18,7 +18,7 @@ This skill squash-merges a pull request, then ticks the criteria of its issues. 
    - If no check exists, but `.github/workflows/` does: ask the user, because the checks can still be starting.
 
    Done when each check passed.
-3. **Review**: Spawn the agent `zhide915-skills:reviewer` with the pull request number. Skip the review if this session has an Approve from that agent for the same head SHA.
+3. **Review**: Spawn the agent `tzd:reviewer` with the pull request number. Skip the review if this session has an Approve from that agent for the same head SHA.
    - If the verdict is Block: stop, unless the user said "merge anyway".
 
    Done when the head SHA has an Approve and is the pinned head, or the user said "merge anyway".
